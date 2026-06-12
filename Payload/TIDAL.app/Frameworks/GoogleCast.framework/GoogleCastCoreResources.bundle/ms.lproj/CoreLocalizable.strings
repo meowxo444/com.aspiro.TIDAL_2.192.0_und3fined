@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Tetapan > Google > Peranti & perkongsian > Hantar kepada peranti ini";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Pastikan anda menerima permintaan penghantaran pada %@ anda";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Pastikan anda memilih Benarkan Penghantaran dalam profil anda pada tetapan tablet anda.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Pada tablet anda, akses %@ dan Benarkan Penghantaran dalam profil anda.";
+"CAST_CONNECTION_FAILED_TITLE" = "Tidak Dapat Dihantar kepada %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Menghantar";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Pastikan pemberitahuan didayakan pada %@ anda";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Tutup";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Cuba Lagi";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Terima permintaan penghantaran pada %@ anda";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Batal";

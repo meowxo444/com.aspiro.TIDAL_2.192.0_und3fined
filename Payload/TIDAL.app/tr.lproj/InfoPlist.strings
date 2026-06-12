@@ -1,0 +1,12 @@
+"reaction_fire" = "Alev emojisi";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast hoparlöre bağlanmak için Bluetooth kullanıyor";
+"NSMicrophoneUsageDescription" = "Reklamlar mikrofonu kullanabilir";
+"reaction_love_eyes" = "Kalp gözlü emoji";
+"NSLocalNetworkUsageDescription" = "Bu, TIDAL'ın yerel ağınızdaki Chromecast gibi aygıtlara ve hoparlörlere bağlanmasına ve bu cihazlara yayın yapmasına izin verecek.";
+"NSPhotoLibraryUsageDescription" = "TIDAL, profil resmi eklemenize imkan sağlamak için Fotoğraflar'ı kullanmaktadır";
+"NSFaceIDUsageDescription" = "Açık içeriğe izin vermek için kimlik doğrulaması yapma";
+"NSCameraUsageDescription" = "TIDAL, profil resmi eklemenize imkan sağlamak için kamerayı kullanmaktadır";
+"add_reaction" = "Tepki Ekle";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast hoparlöre bağlanmak için için Bluetooth kullanıyor";
+"collapse_reactions" = "Tepkileri Daralt";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL, herhangi bir sanatçının sosyal medya paylaşımlarından resim kaydetmenize imkan sağlamaktadır";

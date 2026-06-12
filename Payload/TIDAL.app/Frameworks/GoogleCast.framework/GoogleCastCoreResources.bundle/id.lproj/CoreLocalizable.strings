@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Setelan > Google > Perangkat & berbagi > Transmisikan ke perangkat ini";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Pastikan Anda menerima permintaan transmisi di %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Pastikan Anda memilih Izinkan Transmisi di profil Anda di setelan tablet.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Di tablet, buka %@ dan Izinkan Transmisi di profil Anda.";
+"CAST_CONNECTION_FAILED_TITLE" = "Tidak Dapat Mentransmisikan ke %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Mentransmisikan";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Pastikan notifikasi diaktifkan di %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Tutup";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Coba Lagi";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Terima permintaan transmisi di %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Batalkan";

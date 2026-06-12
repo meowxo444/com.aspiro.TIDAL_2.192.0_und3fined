@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Ustawienia > Google > Urządzenia i udostępnianie > Przesyłaj na to urządzenie";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Zaakceptuj prośbę o przesłanie na Twoje urządzenie %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "W ustawieniach tabletu wybierz „Zezwól na przesyłanie w swoim profilu”.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Na tablecie otwórz %@ i zezwól na przesyłanie w swoim profilu.";
+"CAST_CONNECTION_FAILED_TITLE" = "Nie udało się przesłać na urządzenie %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Przesyłanie";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Upewnij się, że na urządzeniu %@ są włączone powiadomienia";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Zamknij";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Spróbuj ponownie";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Zaakceptuj prośbę o przesłanie na Twoje urządzenie %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Anuluj";

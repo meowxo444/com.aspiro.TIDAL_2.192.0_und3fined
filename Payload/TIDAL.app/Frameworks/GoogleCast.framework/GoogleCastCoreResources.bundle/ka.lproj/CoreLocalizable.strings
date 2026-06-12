@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "პარამეტრები > Google > მოწყობილობები და გაზიარება > ამ მოწყობილობაზე ტრანსლირება";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "დარწმუნდით, რომ დაეთანხმეთ ტრანსლირების მოთხოვნას თქვენს %@-ზე";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "დარწმუნდით, რომ აირჩიეთ „ტრანსლირების ნების დართვა“ თქვენს პროფილში, თქვენი ტაბლეტის პარამეტრებში.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "თქვენს ტაბლეტში გადადით %@-ში და ტრანსლირების ნება დართეთ თქვენს პროფილში.";
+"CAST_CONNECTION_FAILED_TITLE" = "%@-ზე ტრანსლირება ვერ მოხერხდა";
+"CAST_CONNECTION_WAIT_TITLE" = "ტრანსლირება";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "დარწმუნდით, რომ შეტყობინებები ჩართულია თქვენს %@-ზე";
+"CAST_CONNECTION_CLOSE_BUTTON" = "დახურვა";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ხელახლა ცდა";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "დაეთანხმეთ ტრანსლირების მოთხოვნას თქვენს %@-ზე";
+"CAST_CONNECTION_CANCEL_BUTTON" = "გაუქმება";

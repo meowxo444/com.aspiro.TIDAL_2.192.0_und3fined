@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Настройки > Google > Устройства и обмен данными > Трансляция на это устройство";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Не забудьте принять запрос на трансляцию на устройстве \"%@\"";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Выберите \"Разрешение на трансляцию при выполненном входе в профиль\" в настройках планшета.";
+"GROUP_NAME" = "\"%1$@\" и ещё %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "На планшете откройте \"%@\" и выберите \"Разрешить трансляцию\" в своем профиле";
+"CAST_CONNECTION_FAILED_TITLE" = "%@: ошибка трансляции";
+"CAST_CONNECTION_WAIT_TITLE" = "Транслируется";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Убедитесь, что на устройстве \"%@\" включены уведомления";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Закрыть";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Повторить";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Примите запрос на трансляцию на устройстве \"%@\"";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Отмена";

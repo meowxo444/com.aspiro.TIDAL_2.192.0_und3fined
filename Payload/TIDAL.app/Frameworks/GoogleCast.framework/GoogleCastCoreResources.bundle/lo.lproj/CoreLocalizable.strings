@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "ການຕັ້ງຄ່າ > Google > ອຸປະກອນ ແລະ ການແບ່ງປັນ > ສົ່ງສັນຍານໄປຫາອຸປະກອນນີ້";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "ກະລຸນາກວດສອບວ່າທ່ານຕອບຮັບຄຳຮ້ອງຂໍການສົ່ງສັນຍານຢູ່ %@ ຂອງທ່ານ";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "ກະລຸນາກວດສອບວ່າທ່ານເລືອກ ອະນຸຍາດໃຫ້ສົ່ງສັນຍານ ໃນໂປຣໄຟລ໌ໃນການຕັ້ງຄ່າຂອງແທັບເລັດຂອງທ່ານແລ້ວ.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "ຢູ່ແທັບເລັດຂອງທ່ານ, ໃຫ້ເຂົ້າໄປ %@ ແລ້ວເລືອກອະນຸຍາດໃຫ້ສົ່ງສັນຍານໃນໂປຣໄຟລ໌ຂອງທ່ານ.";
+"CAST_CONNECTION_FAILED_TITLE" = "ບໍ່ສາມາດສົ່ງສັນຍານໄປຫາ %@ ໄດ້";
+"CAST_CONNECTION_WAIT_TITLE" = "ກຳລັງສົ່ງສັນຍານ";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "ກະລຸນາກວດສອບວ່າເປີດໃຊ້ການແຈ້ງເຕືອນຢູ່ %@ ຂອງທ່ານແລ້ວ";
+"CAST_CONNECTION_CLOSE_BUTTON" = "ປິດ";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ລອງໃໝ່";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "ຕອບຮັບຄຳຮ້ອງຂໍການສົ່ງສັນຍານຢູ່ %@ ຂອງທ່ານ";
+"CAST_CONNECTION_CANCEL_BUTTON" = "ຍົກເລີກ";

@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Innstillinger > Google > Enheter og deling > Cast til denne enheten";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Sørg for å godta cast-forespørselen på %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Sørg for å velge Tillat casting i profilen din i innstillingene på nettbrettet.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "På nettbrettet går du til %@ og velger Tillat casting i profilen din.";
+"CAST_CONNECTION_FAILED_TITLE" = "Kunne ikke caste til %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Casting";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Sørg for at varsler er påslått på %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Lukk";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Prøv på nytt";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Godta cast-forespørselen på %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Avbryt";

@@ -1,0 +1,12 @@
+"reaction_fire" = "Emotikon vatre";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast koristi Bluetooth za povezivanje sa zvučnicima";
+"NSMicrophoneUsageDescription" = "Za oglase se možda koristi mikrofon";
+"reaction_love_eyes" = "Emotikon „zaljubljen“";
+"NSLocalNetworkUsageDescription" = "Ovo će omogućiti TIDAL aplikaciji da se na tvojoj lokalnoj mreži poveže sa uređajima i zvučnicima kao što je Chromecast, i da na njih strimuje sadržaje.";
+"NSPhotoLibraryUsageDescription" = "TIDAL koristi aplikaciju Photos za dodavanje slike profila";
+"NSFaceIDUsageDescription" = "Autentifikuj se da dozvoliš eksplicitni sadržaj";
+"NSCameraUsageDescription" = "TIDAL koristi kameru da bi ti omogućio dodavanje slike profila";
+"add_reaction" = "Dodaj reakciju";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast koristi Bluetooth za povezivanje sa zvučnicima";
+"collapse_reactions" = "Sakrij reakcije";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL omogućava da sačuvaš slike iz društvenog fida izvođača";

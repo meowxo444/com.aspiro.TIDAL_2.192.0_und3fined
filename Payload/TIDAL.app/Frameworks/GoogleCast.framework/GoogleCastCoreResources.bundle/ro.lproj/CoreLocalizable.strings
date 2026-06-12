@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Setări > Google > Dispozitive și permiterea accesului > Proiectați pe acest dispozitiv";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Asigurați-vă că acceptați solicitarea de proiectare pe %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Selectați Permiteți proiectarea în profil din setările tabletei.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Pe tabletă, accesați %@ și selectați Permiteți proiectarea în profil.";
+"CAST_CONNECTION_FAILED_TITLE" = "Nu s-a putut proiecta pe %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Se proiectează";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Asigurați-vă că notificările sunt activate pe %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Închideți";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Încercați din nou";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Acceptați solicitarea de proiectare pe %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Anulați";

@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Settings > Google > Devices & sharing > Cast to this device";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Make sure to accept the cast request on your %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Make sure you select Allow Cast in your profile in your tablet's settings.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "On your tablet, go to %@ and Allow Cast in your profile.";
+"CAST_CONNECTION_FAILED_TITLE" = "Couldn't Cast to %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Casting";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Make sure notifications are enabled on your %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Close";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Try Again";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Accept cast request on your %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Cancel";

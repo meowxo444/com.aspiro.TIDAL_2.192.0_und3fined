@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Ajustes > Google > Dispositivos y uso compartido > Enviar a este dispositivo";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Asegúrate de aceptar la solicitud de envío en tu %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Asegúrate de que has seleccionado Permitir envío en tu perfil en los ajustes de tu tablet.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "En tu tablet, ve a %@ y selecciona Permitir envío en tu perfil.";
+"CAST_CONNECTION_FAILED_TITLE" = "No se ha podido enviar a %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Enviando";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Asegúrate de que las notificaciones están activadas en tu %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Cerrar";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Reintentar";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Acepta la solicitud de envío en tu %@.";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Cancelar";

@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Asetukset > Google > Laitteet ja jakaminen > Striimaa tähän laitteeseen";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Varmista, että hyväksyt striimauspyynnön laitteella %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Varmista, että \"Salli striimaus\" on valittuna profiilissasi tabletin asetuksissa.";
+"GROUP_NAME" = "%1$@+%2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Siirry tabletilla tänne: %@. Valitse sitten profiilissasi \"Salli striimaus\".";
+"CAST_CONNECTION_FAILED_TITLE" = "Ei voitu striimata laitteeseen %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Striimaus";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Varmista, että ilmoitukset ovat käytössä laitteella %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Sulje";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Yritä uudelleen";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Hyväksy striimauspyyntö laitteella %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Peruuta";

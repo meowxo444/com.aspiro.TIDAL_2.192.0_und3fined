@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "„Nustatymai“ > „Google“ > „Įrenginiai ir bendrinimas“ > „Perduoti į šį įrenginį“";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Įsitikinkite, kad priėmėte perdavimo užklausą įrenginyje „%@“";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Įsitikinkite, kad planšetinio kompiuterio nustatymuose pasirinkote „Leisti perduoti profilyje“.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Planšetiniame kompiuteryje eikite į skiltį %@ ir pasirinkite „Leisti perduoti profilyje“.";
+"CAST_CONNECTION_FAILED_TITLE" = "Nepavyko perduoti į įrenginį „%@“";
+"CAST_CONNECTION_WAIT_TITLE" = "Perduodama";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Įsitikinkite, kad pranešimai įjungti įrenginyje „%@“";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Uždaryti";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Bandyti dar kartą";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Priimkite perdavimo užklausą įrenginyje „%@“";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Atšaukti";

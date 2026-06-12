@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "[設定] > [Google] > [デバイス、共有] > [このデバイスにキャスト]";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "%@ でキャスト リクエストを承認してください";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "タブレットの設定にあるあなたのプロファイルで [キャストを許可] を選択していることを確認します。";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "タブレットで %@ に移動し、あなたのプロファイルでのキャストを許可します。";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ にキャストできませんでした";
+"CAST_CONNECTION_WAIT_TITLE" = "キャスト";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "%@ で通知がオンになっていることを確認します";
+"CAST_CONNECTION_CLOSE_BUTTON" = "閉じる";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "再試行";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "%@ でキャスト リクエストを承認してください";
+"CAST_CONNECTION_CANCEL_BUTTON" = "キャンセル";

@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "ការកំណត់ > Google > ឧបករណ៍ និងការចែករំលែក > ភ្ជាប់ទៅឧបករណ៍នេះ";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "សូមប្រាកដ​ថា​ត្រូវ​ទទួលយក​សំណើ​ភ្ជាប់​នៅលើ %@ របស់អ្នក";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "ត្រូវប្រាកដថាអ្នកជ្រើសរើស \"អនុញ្ញាតការបញ្ជូន\" នៅក្នុងកម្រងព័ត៌មានរបស់អ្នកនៅក្នុងការកំណត់ថេប្លេតរបស់អ្នក។";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "នៅលើថេប្លេតរបស់អ្នក សូមចូលទៅកាន់ %@ និងអនុញ្ញាតការបញ្ជូននៅក្នុងកម្រងព័ត៌មានរបស់អ្នក។";
+"CAST_CONNECTION_FAILED_TITLE" = "មិនអាចភ្ជាប់ទៅកាន់ %@ បានទេ";
+"CAST_CONNECTION_WAIT_TITLE" = "កំពុងបញ្ជូន";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "ត្រូវប្រាកដថាការជូនដំណឹងត្រូវបានបើកនៅលើ %@ របស់អ្នក";
+"CAST_CONNECTION_CLOSE_BUTTON" = "បិទ";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ព្យាយាមម្តងទៀត";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "ទទួលយក​សំណើ​ភ្ជាប់​នៅលើ %@ របស់អ្នក";
+"CAST_CONNECTION_CANCEL_BUTTON" = "បោះបង់";

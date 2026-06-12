@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Iestatījumi > Google > Ierīces un kopīgošana > Apraide uz šo ierīci";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Noteikti pieņemiet apraides pieprasījumu savā ierīcē (%@)";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Planšetdatora iestatījumos noteikti atlasiet “Atļaut apraidi jūsu profilā”.";
+"GROUP_NAME" = "%1$@+%2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Planšetdatorā pārejiet uz sadaļu %@ un atlasiet Atļaut apraidi jūsu profilā.";
+"CAST_CONNECTION_FAILED_TITLE" = "Nevarēja veikt apraidi uz ierīci %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Tiek veikta apraide";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Jūsu ierīcē (%@) ir jābūt iespējotiem paziņojumiem";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Aizvērt";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Mēģināt vēlreiz";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Pieņemiet apraides pieprasījumu savā ierīcē (%@)";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Atcelt";

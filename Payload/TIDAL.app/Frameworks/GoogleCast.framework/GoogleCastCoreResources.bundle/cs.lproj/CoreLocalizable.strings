@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Nastavení > Google > Zařízení a sdílení > Odesílat do tohoto zařízení";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "V zařízení %@ je třeba přijmout žádost o odesílání";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "V nastavení tabletu vyberte možnost Povolit odesílání v profilu.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "V tabletu přejděte na %@ a povolte odesílání v profilu.";
+"CAST_CONNECTION_FAILED_TITLE" = "Do zařízení %@ nelze odesílat";
+"CAST_CONNECTION_WAIT_TITLE" = "Odesílání";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "V zařízení %@ musí být zapnutá oznámení";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Zavřít";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Zkusit znovu";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Přijmout žádost o odesílání v zařízení %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Zrušit";

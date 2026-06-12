@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "அமைப்புகள் > Google > சாதனங்கள் & பகிர்தல் > இந்தச் சாதனத்திற்கு அலைபரப்பு";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "%@ இல் அலைபரப்புக் கோரிக்கை ஏற்கப்படுவதை உறுதிப்படுத்திக் கொள்ளவும்";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "டேப்லெட்டின் அமைப்புகளுக்குச் சென்று, உங்கள் சுயவிவரத்தில் ‘அலைபரப்புதலை அனுமதி’ என்பதைத் தேர்வுசெய்வதை உறுதிப்படுத்திக்கொள்ளவும்.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "உங்கள் டேப்லெட்டில் %@ என்பதற்குச் சென்று, உங்கள் சுயவிவரத்தில் அலைபரப்புதலை அனுமதிக்கவும்.";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ இல் அலைபரப்ப முடியவில்லை";
+"CAST_CONNECTION_WAIT_TITLE" = "அலைபரப்புகிறது";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "%@ இல் அறிவிப்புகள் இயக்கப்பட்டிருப்பதை உறுதிப்படுத்திக் கொள்ளவும்";
+"CAST_CONNECTION_CLOSE_BUTTON" = "மூடுக";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "மீண்டும் முயல்க";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "%@ இல் அலைபரப்புக் கோரிக்கையை ஏற்கவும்";
+"CAST_CONNECTION_CANCEL_BUTTON" = "ரத்துசெய்";

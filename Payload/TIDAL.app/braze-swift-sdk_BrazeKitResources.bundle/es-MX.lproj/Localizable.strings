@@ -1,0 +1,10 @@
+"braze.push.action.more" = "Más";
+"braze.push.action.yes" = "Si";
+"braze.push.action.confirm" = "Confirmar";
+"braze.push.action.decline" = "Declinar";
+"braze.push.action.next" = "Siguiente";
+"braze.push.action.gotoapp" = "Acceder a la aplicación";
+"braze.webview.no-connection" = "No se puede establecer conexión con la red. Por favor, vuelva a intentarlo más tarde.";
+"braze.push.action.cancel" = "Cancelar";
+"braze.push.action.no" = "No";
+"braze.push.action.accept" = "Aceptar";

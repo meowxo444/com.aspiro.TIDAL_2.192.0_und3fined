@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Instellings > Google > Toestelle en deling > Saai na hierdie toestel toe uit";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Maak seker dat jy die uitsaaiversoek op jou %@ aanvaar";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Maak seker dat jy Laat Uitsending Toe op jou profiel in jou tablet se instellings kies.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Gaan op jou tablet na %@ en laat uitsending op jou profiel toe.";
+"CAST_CONNECTION_FAILED_TITLE" = "Kon nie na %@ toe uitsaai nie";
+"CAST_CONNECTION_WAIT_TITLE" = "Saai tans uit";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Maak seker dat kennisgewings op jou %@ geaktiveer is";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Maak toe";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Probeer weer";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Aanvaar uitsaaiversoek op jou %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Kanselleer";

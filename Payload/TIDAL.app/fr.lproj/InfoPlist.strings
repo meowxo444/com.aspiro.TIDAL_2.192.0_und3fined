@@ -1,0 +1,12 @@
+"reaction_fire" = "Emoji feu";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast utilise le Bluetooth pour se connecter aux haut-parleurs";
+"NSMicrophoneUsageDescription" = "L'application peut utiliser le micro";
+"reaction_love_eyes" = "Emoji yeux en cœur";
+"NSLocalNetworkUsageDescription" = "Cela permettra à TIDAL de se connecter à votre réseau local et de streamer sur des enceintes et des appareils tels que Chromecast.";
+"NSPhotoLibraryUsageDescription" = "TIDAL permet d'utiliser des photos pour ajouter une image de profil";
+"NSFaceIDUsageDescription" = "S'identifier pour autoriser les contenus explicites.";
+"NSCameraUsageDescription" = "TIDAL utilise une caméra pour vous permettre d'ajouter une image de profil";
+"add_reaction" = "Ajouter une réaction";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast utilise le Bluetooth pour se connecter aux haut-parleurs";
+"collapse_reactions" = "Réduire les réactions";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL vous permet de sauvegarder des images à partir du réseau social d'un artiste";

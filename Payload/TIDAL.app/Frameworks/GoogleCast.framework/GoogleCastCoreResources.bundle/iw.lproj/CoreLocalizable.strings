@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "‏'הגדרות' > Google > 'מכשירים ושיתוף' > 'הפעלת Cast למכשיר הזה'";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "‏עליך לאשר את הבקשה להפעיל Cast במכשיר %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "‏עליך לוודא שבחרת באפשרות 'אישור של הפעלת Cast' בפרופיל שלך בהגדרות הטאבלט.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "‏בטאבלט עוברים אל %@ ובוחרים 'אישור של הפעלת Cast בפרופיל'.";
+"CAST_CONNECTION_FAILED_TITLE" = "‏אי אפשר להפעיל Cast אל %@";
+"CAST_CONNECTION_WAIT_TITLE" = "מתבצעת העברה";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "צריך לוודא שההתראות מופעלות במכשיר %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "סגירה";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ניסיון חוזר";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "‏צריך לאשר את הבקשה להפעלת Cast במכשיר %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "ביטול";

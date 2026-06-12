@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Seaded > Google > Seadmed ja jagamine > Ülekandmine sellesse seadmesse";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Veenduge, et võtaksite seadmes %@ ülekandmise taotluse vastu.";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Valige kindlasti oma profiilis tahvelarvuti seadetes valik „Luba ülekandmine”.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Avage tahvelarvutis %@ ja lubage oma profiilil ülekandmine.";
+"CAST_CONNECTION_FAILED_TITLE" = "Ei saanud seadmesse %@ üle kanda";
+"CAST_CONNECTION_WAIT_TITLE" = "Ülekandmine";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Veenduge, et teie seadmes %@ oleksid märguanded lubatud.";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Sule";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Proovi uuesti";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Võtke ülekandmise taotlus vastu seadmes %@.";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Tühista";

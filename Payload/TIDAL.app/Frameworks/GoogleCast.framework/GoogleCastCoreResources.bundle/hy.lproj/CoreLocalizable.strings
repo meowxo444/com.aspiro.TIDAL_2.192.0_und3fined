@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Կարգավորումներ > Google > Սարքեր և համատեղ օգտագործում > Հեռարձակել այս սարքում";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Համոզվեք, որ ընդունել եք ձեր %@ սարքում հեռարձակման հարցումը";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Համոզվեք, որ պլանշետի կարգավորումներում՝ ձեր պրոֆիլում ընտրել եք «Թույլատրել հեռարձակումը»։";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Պլանշետում անցեք %@ և ձեր պրոֆիլում թույլատրեք հեռարձակումը։";
+"CAST_CONNECTION_FAILED_TITLE" = "Չհաջողվեց հեռարձակել %@ սարքում";
+"CAST_CONNECTION_WAIT_TITLE" = "Հեռարձակում";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Համոզվեք, որ ծանուցումները միացված են ձեր %@ սարքում";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Փակել";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Նորից փորձել";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Ընդունեք ձեր %@ սարքում հեռարձակման հարցումը";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Չեղարկել";

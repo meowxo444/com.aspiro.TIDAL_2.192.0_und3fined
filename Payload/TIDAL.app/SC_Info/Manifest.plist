@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SinfPaths</key>
+	<array>
+		<string>SC_Info/TIDAL.sinf</string>
+	</array>
+	<key>SinfReplicationPaths</key>
+	<array>
+		<string>Frameworks/BrazeKit.framework/SC_Info/BrazeKit.sinf</string>
+		<string>Frameworks/GoogleCast.framework/SC_Info/GoogleCast.sinf</string>
+		<string>Frameworks/Lottie.framework/SC_Info/Lottie.sinf</string>
+		<string>Frameworks/OTPublishersHeadlessSDK.framework/SC_Info/OTPublishersHeadlessSDK.sinf</string>
+		<string>Frameworks/SonicPlayer_ios_sdk.framework/SC_Info/SonicPlayer_ios_sdk.sinf</string>
+		<string>Frameworks/SonyCastSDK.framework/SC_Info/SonyCastSDK.sinf</string>
+		<string>PlugIns/TIDAL-Widget Extension.appex/SC_Info/TIDAL-Widget Extension.sinf</string>
+		<string>PlugIns/TIDALNotificationExtension.appex/SC_Info/TIDALNotificationExtension.sinf</string>
+		<string>PlugIns/TIDALSiriExtension.appex/SC_Info/TIDALSiriExtension.sinf</string>
+		<string>Watch/Watch.app/PlugIns/WatchExtension.appex/Frameworks/Realm.framework/SC_Info/Realm.sinf</string>
+		<string>Watch/Watch.app/PlugIns/WatchExtension.appex/Frameworks/RealmSwift.framework/SC_Info/RealmSwift.sinf</string>
+		<string>Watch/Watch.app/PlugIns/WatchExtension.appex/SC_Info/WatchExtension.sinf</string>
+		<string>SC_Info/TIDAL.sinf</string>
+	</array>
+</dict>
+</plist>

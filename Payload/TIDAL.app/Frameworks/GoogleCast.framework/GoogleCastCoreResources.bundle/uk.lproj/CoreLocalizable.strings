@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "\"Налаштування\" > Google > \"Пристрої і спільний доступ\" > \"Транслювати на цьому пристрої\"";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Переконайтеся, що ви прийняли запит на трансляцію на пристрої \"%@\"";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Переконайтеся, що в налаштуваннях планшета у вашому профілі вибрано \"Дозволити трансляцію\".";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "На планшеті виберіть %@ і у своєму профілі виберіть \"Дозволити трансляцію\".";
+"CAST_CONNECTION_FAILED_TITLE" = "Помилка трансляції на пристрій \"%@\"";
+"CAST_CONNECTION_WAIT_TITLE" = "Трансляція";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Переконайтеся, що на пристрої \"%@\" увімкнено сповіщення";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Закрити";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Повторити спробу";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Прийміть запит на трансляцію на пристрої \"%@\"";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Скасувати";

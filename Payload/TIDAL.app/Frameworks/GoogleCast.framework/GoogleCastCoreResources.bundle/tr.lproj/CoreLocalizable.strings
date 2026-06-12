@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Ayarlar > Google > Cihazlar ve paylaşım > Bu cihazda yayınla";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "%@ cihazınızdaki yayın isteğini kabul ettiğinizden emin olun";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Tabletinizdeki ayarlardan profilinizde \"Yayınlamaya İzin Ver\"i seçtiğinizden emin olun.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Tabletinizde %@ bölümüne gidip profilinizde \"Yayınlamaya İzin Ver\"i seçin.";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ cihazında yayınlanamadı";
+"CAST_CONNECTION_WAIT_TITLE" = "Yayınlanıyor";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "%@ cihazınızda bildirimlerin etkinleştirildiğinden emin olun";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Kapat";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Tekrar Dene";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "%@ cihazınızdaki yayın isteğini kabul edin";
+"CAST_CONNECTION_CANCEL_BUTTON" = "İptal";

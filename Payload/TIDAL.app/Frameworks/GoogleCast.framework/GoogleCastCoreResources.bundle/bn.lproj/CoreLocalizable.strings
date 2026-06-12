@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "সেটিংস > Google > ডিভাইস ও শেয়ারিং > এই ডিভাইসে কাস্ট করুন";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "দেখে নিন যে %@-এ কাস্ট করার অনুরোধ গ্রহণ করা হয়েছে কিনা";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "ট্যাবলেটের সেটিংসে গিয়ে আপনার প্রোফাইলে 'কাস্ট করার অনুমতি দিন' বিকল্পটি বেছে নিতে ভুলবেন না।";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "আপনার ট্যাবলেটে %@-এ গিয়ে আপনার প্রোফাইল থেকে কাস্ট করার অনুমতি দিন।";
+"CAST_CONNECTION_FAILED_TITLE" = "%@-এ কাস্ট করা যায়নি";
+"CAST_CONNECTION_WAIT_TITLE" = "কাস্ট করা হচ্ছে";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "দেখে নিন যে আপনার %@-এ বিজ্ঞপ্তি বিকল্প চালু করা আছে কিনা";
+"CAST_CONNECTION_CLOSE_BUTTON" = "বন্ধ করুন";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "আবার চেষ্টা করুন";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "আপনার %@-এ কাস্ট করার অনুরোধ গ্রহণ করুন";
+"CAST_CONNECTION_CANCEL_BUTTON" = "বাতিল করুন";

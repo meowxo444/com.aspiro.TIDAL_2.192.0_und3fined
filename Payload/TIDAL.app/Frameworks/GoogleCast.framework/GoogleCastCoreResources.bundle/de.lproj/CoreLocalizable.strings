@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "„Einstellungen“ > „Google“ > „Geräte und Teilen“ > „Auf dieses Gerät streamen“";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Achte darauf, dass du die Streaminganfrage auf „%@“ akzeptierst";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Achte darauf, dass „Streamen in meinem Profil zulassen“ in den Einstellung deines Tablets ausgewählt ist.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Gehe auf deinem Tablet zu „%@“ und wähle „Streamen in meinem Profil zulassen“ aus.";
+"CAST_CONNECTION_FAILED_TITLE" = "Streaming auf „%@“ nicht möglich";
+"CAST_CONNECTION_WAIT_TITLE" = "Streaming";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Achte darauf, dass Benachrichtigungen auf „%@“ aktiviert sind";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Schließen";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Wiederholen";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Akzeptiere die Streaminganfrage auf „%@“";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Abbrechen";

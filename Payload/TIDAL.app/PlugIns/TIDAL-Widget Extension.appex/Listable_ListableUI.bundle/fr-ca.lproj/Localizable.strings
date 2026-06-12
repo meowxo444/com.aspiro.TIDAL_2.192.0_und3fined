@@ -1,0 +1,4 @@
+"reorder.AccessibilityAction.MoveDown" = "Déplacer vers le bas";
+"reorder.AccessibilityHint" = "Touchez deux fois et maintenez appuyé, attendez le son, puis glissez pour réarranger.";
+"reorder.AccessibilityAction.MoveUp" = "Déplacer vers le haut";
+"reorder.AccessibilityLabel" = "Réorganiser";

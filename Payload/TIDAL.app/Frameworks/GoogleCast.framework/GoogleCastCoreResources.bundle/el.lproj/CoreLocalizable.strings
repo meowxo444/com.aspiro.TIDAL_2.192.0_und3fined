@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Ρυθμίσεις > Google > Συσκευές και κοινοποίηση > Μετάδοση σε αυτήν τη συσκευή";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Φροντίστε να αποδεχτείτε το αίτημα μετάδοσης στη συσκευή %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Βεβαιωθείτε ότι έχετε επιλέξει Να επιτρέπεται η μετάδοση στο προφίλ σας, στις ρυθμίσεις του tablet.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Στο tablet, μεταβείτε στο μενού %@ και επιλέξτε Να επιτρέπεται η μετάδοση στο προφίλ σας.";
+"CAST_CONNECTION_FAILED_TITLE" = "Δεν ήταν δυνατή η μετάδοση στη συσκευή %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Μετάδοση";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Βεβαιωθείτε ότι οι ειδοποιήσεις είναι ενεργές στη συσκευή %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Κλείσιμο";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Επανάληψη";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Αποδεχτείτε το αίτημα μετάδοσης στη συσκευή %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Ακύρωση";

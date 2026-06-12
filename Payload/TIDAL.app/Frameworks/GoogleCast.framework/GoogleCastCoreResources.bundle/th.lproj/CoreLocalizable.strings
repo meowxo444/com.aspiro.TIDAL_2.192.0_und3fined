@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "การตั้งค่า > Google > อุปกรณ์และการแชร์ > แคสต์มายังอุปกรณ์นี้";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "อย่าลืมยอมรับคำขอแคสต์ใน \"%@\"";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "ตรวจสอบว่าได้เลือก \"อนุญาตให้แคสต์\" ในโปรไฟล์ในการตั้งค่าของแท็บเล็ตแล้ว";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "ในแท็บเล็ต ให้ไปที่ %@ แล้วเลือก \"อนุญาตให้แคสต์\" ในโปรไฟล์";
+"CAST_CONNECTION_FAILED_TITLE" = "แคสต์ไปยัง %@ ไม่ได้";
+"CAST_CONNECTION_WAIT_TITLE" = "กำลังแคสต์";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "ตรวจสอบว่าเปิดใช้การแจ้งเตือนใน \"%@\" แล้ว";
+"CAST_CONNECTION_CLOSE_BUTTON" = "ปิด";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ลองอีกครั้ง";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "ยอมรับคำขอแคสต์ใน \"%@\"";
+"CAST_CONNECTION_CANCEL_BUTTON" = "ยกเลิก";

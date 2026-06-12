@@ -1,0 +1,5 @@
+"NSBluetoothPeripheralUsageDescription" = "Advertisements may use bluetooth";
+"NSCameraUsageDescription" = "TIDAL uses camera to let you add a profile image";
+"NSMicrophoneUsageDescription" = "Advertisements may use microphone";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL lets you save images from an artists's social feed";
+"NSPhotoLibraryUsageDescription" = "TIDAL uses photos to let you add a profile image";

@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Paramètres > Google > Appareils et partage > Caster sur cet appareil";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Veillez à accepter la demande de diffusion sur votre %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Veillez à sélectionner \"Autoriser le casting sur votre profil\" dans les paramètres de la tablette.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Sur votre tablette, accédez à %@, puis sélectionnez \"Autoriser le casting sur votre profil\".";
+"CAST_CONNECTION_FAILED_TITLE" = "Impossible de caster sur %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Diffusion";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Assurez-vous que les notifications sont activées sur votre %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Fermer";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Réessayer";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Acceptez la demande de diffusion sur votre %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Annuler";

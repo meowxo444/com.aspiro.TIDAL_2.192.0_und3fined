@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Mga Setting > Google > Mga device at pag-share > Mag-cast sa device na ito";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Tiyaking tatanggapin ang kahilingan sa pag-cast sa iyong %@.";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Tiyaking pipiliin mo ang Payagan ang Pag-cast sa iyong profile sa mga setting ng tablet mo.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Sa iyong tablet, pumunta sa %@ at Payagan ang Pag-cast sa profile mo.";
+"CAST_CONNECTION_FAILED_TITLE" = "Hindi Makapag-cast sa %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Nagka-cast";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Tiyaking naka-enable ang mga notification sa iyong %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Isara";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Subukan Ulit";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Tanggapin ang kahilingan sa pag-cast sa iyong %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Kanselahin";

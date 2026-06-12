@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Nastavitve > Google > Naprave in deljenje > Predvajanje v tej napravi";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Sprejeti morate zahtevo za predvajanje v napravi %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "V profilu v nastavitvah tabličnega računalnika izberite »Dovoli predvajanje«.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "V tabličnem računalniku odprite %@ in v profilu dovolite predvajanje.";
+"CAST_CONNECTION_FAILED_TITLE" = "Ni bilo mogoče predvajati v napravo %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Predvajanje";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Preverite, ali so v napravi %@ omogočena obvestila";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Zapri";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Poskusi znova";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Sprejmite zahtevo za predvajanje v napravi %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Prekliči";

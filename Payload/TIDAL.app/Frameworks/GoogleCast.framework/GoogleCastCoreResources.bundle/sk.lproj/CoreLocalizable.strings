@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Nastavenia > Google > Zariadenia a zdieľanie > Prenos do tohto zariadenia";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "V zariadení %@ musíte prijať žiadosť o prenos";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "V nastaveniach tabletu musíte vo svojom profile vybrať Povoliť prenos.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "V tablete prejdite do sekcie %@ a vo svojom profile vyberte Povoliť prenos.";
+"CAST_CONNECTION_FAILED_TITLE" = "Do zariadenia %@ sa nedá prenášať";
+"CAST_CONNECTION_WAIT_TITLE" = "Prenáša sa";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Skontrolujte, či sú v zariadení %@ povolené upozornenia";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Zavrieť";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Skúsiť znova";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Prijmite v zariadení %@ žiadosť o prenos";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Zrušiť";

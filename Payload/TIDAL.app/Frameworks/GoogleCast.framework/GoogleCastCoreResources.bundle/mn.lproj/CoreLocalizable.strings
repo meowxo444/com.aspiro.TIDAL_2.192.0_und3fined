@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Тохиргоо > Google > Төхөөрөмжүүд, хуваалцах > Энэ төхөөрөмжид дамжуулах";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "%@ дээрээ дамжуулах хүсэлтийг зөвшөөрсөн эсэхээ баталгаажуулаарай";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Таблетынхаа тохиргоонд профайлдаа Дамжуулахыг зөвшөөрөхийг сонгосон эсэхээ баталгаажуулаарай.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Таблетдаа %@ руу очиж профайлдаа Дамжуулахыг зөвшөөрнө үү.";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ руу дамжуулж чадсангүй";
+"CAST_CONNECTION_WAIT_TITLE" = "Дамжуулж байна";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "%@ дээрээ мэдэгдлийг идэвхжүүлсэн эсэхийг баталгаажуулаарай";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Хаах";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Дахин оролдох";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "%@ дээрээ дамжуулах хүсэлтийг зөвшөөрнө үү";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Цуцлах";

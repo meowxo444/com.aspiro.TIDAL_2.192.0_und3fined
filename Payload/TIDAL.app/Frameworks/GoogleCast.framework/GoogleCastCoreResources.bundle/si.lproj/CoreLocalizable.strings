@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "සැකසීම් > Google > උපාංගය සහ බෙදා ගැනීම > මෙම උපාංගයට විකාශනය කරන්න";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "ඔබ ඔබේ %@ හි විකාශ ඉල්ලීම පිළිගන්නා බවට සහතික කර ගන්න";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "ඔබ ඔබේ ටැබ්ලටයේ සැකසීම් තුළ ඔබේ පැතිකඩෙහි විකාශය කිරීමට ඉඩ දෙන්න තෝරන බවට වග බලා ගන්න.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "ඔබේ ටැබ්ලටයෙන්, %@ වෙත ගොස් ඔබේ පැතිකඩ තුළ විකාශනයට ඉඩ දෙන්න.";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ වෙත විකාශය කළ නොහැකි විය";
+"CAST_CONNECTION_WAIT_TITLE" = "විකාශය කරමින්";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "ඔබේ %@ මත දැනුම්දීම් සබල කර ඇති බවට වග බලා ගන්න";
+"CAST_CONNECTION_CLOSE_BUTTON" = "වසන්න";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "නැවත උත්සාහ කරන්න";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "ඔබේ %@ හි විකාශ ඉල්ලීම පිළිගන්න";
+"CAST_CONNECTION_CANCEL_BUTTON" = "අවලංගු කරන්න";

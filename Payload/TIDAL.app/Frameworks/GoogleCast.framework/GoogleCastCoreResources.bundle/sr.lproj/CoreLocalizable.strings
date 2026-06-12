@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Подешавања > Google > Уређаји и дељење > Пребацуј на овај уређај";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Обавезно прихватите захтев за пребацивање на уређају %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Водите рачуна да изаберете Омогући пребацивање на профилу у подешавањима таблета.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "На таблету идите на %@ и изаберите Омогући пребацивање на профилу.";
+"CAST_CONNECTION_FAILED_TITLE" = "Пребацивање на уређај %@ није успело";
+"CAST_CONNECTION_WAIT_TITLE" = "Пребацује се";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Водите рачуна да обавештења буду омогућена на уређају %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Затвори";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Пробај поново";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Прихватите захтев за пребацивање на уређају %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Откажи";

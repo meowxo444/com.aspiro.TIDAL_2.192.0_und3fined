@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "‏الإعدادات > Google > الأجهزة والمشاركة > بث المحتوى على هذا الجهاز";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "عليك قبول طلب البث على \"%@\".";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "عليك اختيار \"السماح ببث المحتوى في الملف الشخصي\" من خلال إعدادات الجهاز اللوحي.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "في جهازك اللوحي، انتقِل إلى \"%@\" وانقر على \"السماح ببث المحتوى في الملف الشخصي\".";
+"CAST_CONNECTION_FAILED_TITLE" = "لا يمكن البث على \"%@\"";
+"CAST_CONNECTION_WAIT_TITLE" = "جارٍ البث";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "عليك تفعيل الإشعارات على \"%@\".";
+"CAST_CONNECTION_CLOSE_BUTTON" = "إغلاق";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "إعادة المحاولة";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "عليك قبول طلب البث على \"%@\".";
+"CAST_CONNECTION_CANCEL_BUTTON" = "إلغاء";

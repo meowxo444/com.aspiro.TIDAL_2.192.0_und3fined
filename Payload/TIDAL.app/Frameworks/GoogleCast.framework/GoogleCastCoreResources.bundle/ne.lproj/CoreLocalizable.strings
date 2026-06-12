@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "सेटिङ > Google > डिभाइस तथा सेयरिङ > यो डिभाइसमा कास्ट गर्नुहोस्";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "तपाईंको %@ मा प्राप्त भएको कास्ट गर्ने अनुरोध स्वीकार गर्न नभुल्नुहोला";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "तपाईंले आफ्नो ट्याब्लेटका सेटिङमा गई आफ्नो प्रोफाइलमा \"कास्ट गर्ने अनुमति दिनुहोस्\" भन्ने विकल्प चयन गरेको कुरा सुनिश्चित गर्नुहोस्।";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "आफ्नो ट्याब्लेटको %@ मा जानुहोस् र आफ्नो प्रोफाइलमा \"कास्ट गर्ने अनुमति दिनुहोस्\" भन्ने विकल्प चयन गर्नुहोस्।";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ मा कास्ट गर्न सकिएन";
+"CAST_CONNECTION_WAIT_TITLE" = "कास्ट गरिँदै छ";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "तपाईंको %@ मा सूचना प्राप्त गर्ने सुविधा अन गरिएको छ भन्ने कुरा सुनिश्चित गर्नुहोस्";
+"CAST_CONNECTION_CLOSE_BUTTON" = "बन्द गर्नुहोस्";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "फेरि प्रयास गर्नुहोस्";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "तपाईंको %@ मा प्राप्त भएको कास्ट गर्ने अनुरोध स्वीकार गर्नुहोस्";
+"CAST_CONNECTION_CANCEL_BUTTON" = "रद्द गर्नुहोस्";

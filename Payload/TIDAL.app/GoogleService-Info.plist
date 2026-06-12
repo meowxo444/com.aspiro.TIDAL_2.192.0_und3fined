@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AD_UNIT_ID_FOR_BANNER_TEST</key>
+	<string>ca-app-pub-3940256099942544/2934735716</string>
+	<key>AD_UNIT_ID_FOR_INTERSTITIAL_TEST</key>
+	<string>ca-app-pub-3940256099942544/4411468910</string>
+	<key>CLIENT_ID</key>
+	<string>563682120752-huu9g0c2ijgvlcgs7bv47vp9rg2d5ruc.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.563682120752-huu9g0c2ijgvlcgs7bv47vp9rg2d5ruc</string>
+	<key>API_KEY</key>
+	<string>AIzaSyB1UfP30NOobnQQXemrBpQIjHTZm1V5DZ0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>563682120752</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.aspiro.TIDAL</string>
+	<key>PROJECT_ID</key>
+	<string>tidal-release</string>
+	<key>STORAGE_BUCKET</key>
+	<string>tidal-release.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<true></true>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:563682120752:ios:babd148035537b76</string>
+	<key>DATABASE_URL</key>
+	<string>https://tidal-release.firebaseio.com</string>
+</dict>
+</plist>

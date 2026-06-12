@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Instellingen > Google > Apparaten en delen > Casten naar dit apparaat";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Zorg dat je het castverzoek accepteert op je %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Zorg dat je Casten in je profiel toestaan selecteert in de instellingen van je tablet.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Ga op je tablet naar %@ en selecteer Casten in je profiel toestaan.";
+"CAST_CONNECTION_FAILED_TITLE" = "Kan niet casten naar %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Casten";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Zorg dat meldingen aanstaan op je %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Sluiten";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Opnieuw proberen";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Accepteer het castverzoek op je %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Annuleren";

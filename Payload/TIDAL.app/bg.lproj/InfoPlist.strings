@@ -1,0 +1,12 @@
+"reaction_fire" = "Емоджи огън";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast използва Bluetooth за свързване с високоговорители";
+"NSMicrophoneUsageDescription" = "Рекламите може да използват микрофон";
+"reaction_love_eyes" = "Емоджи с влюбени очи";
+"NSLocalNetworkUsageDescription" = "Това ще позволи на TIDAL да се свързва стриймва към устройства и колонки като Chromecast във вашата локална мрежа";
+"NSPhotoLibraryUsageDescription" = "TIDAL използва „Снимки“, за да ти даде възможност да добавиш профилна снимка";
+"NSFaceIDUsageDescription" = "Удостоверете, за да разрешите нецензурно съдържание";
+"NSCameraUsageDescription" = "TIDAL използва камерата, за да ти даде възможност да добавиш профилна снимка";
+"add_reaction" = "Добави реакция";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast използва Bluetooth за свързване с високоговорители";
+"collapse_reactions" = "Свий реакциите";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL ти позволява да запазваш изображения от социалната емисия на изпълнителя";

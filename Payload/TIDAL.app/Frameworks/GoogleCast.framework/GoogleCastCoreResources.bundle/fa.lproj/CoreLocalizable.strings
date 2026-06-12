@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "‏تنظیمات > Google > دستگاه‌ها و هم‌رسانی > پخش محتوا در این دستگاه";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "حتماً درخواست پخش محتوا در %@ را بپذیرید";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "حتماً «مجاز کردن پخش محتوا در نمایه شما» را در تنظیمات رایانه لوحی انتخاب کنید.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "در رایانه لوحی، به %@ بروید و «مجاز کردن پخش محتوا» را در نمایه خود فعال کنید.";
+"CAST_CONNECTION_FAILED_TITLE" = "محتوا در %@ پخش نشد";
+"CAST_CONNECTION_WAIT_TITLE" = "درحال پخش محتوا";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "مطمئن شوید اعلان‌ها در %@ فعال باشد";
+"CAST_CONNECTION_CLOSE_BUTTON" = "بستن";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "امتحان مجدد";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "درخواست پخش محتوا در %@ را بپذیرید";
+"CAST_CONNECTION_CANCEL_BUTTON" = "لغو";

@@ -1,0 +1,12 @@
+"reaction_fire" = "Emotikom Ogenj";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast uporablja bluetooth za povezovanje na zvočnike";
+"NSMicrophoneUsageDescription" = "Oglasi lahko uporabljajo mikrofon";
+"reaction_love_eyes" = "Emotikon Oči v obliki srčkov";
+"NSLocalNetworkUsageDescription" = "S tem se bo TIDAL lahko povezal in prenašal na naprave in zvočnike, kot npr. Chromecast na vašem lokalnem omrežju";
+"NSPhotoLibraryUsageDescription" = "TIDAL vam na podlagi fotografij omogoča dodajanje profilne slike";
+"NSFaceIDUsageDescription" = "Preverjanje identitete za omogočanje eksplicitne vsebine";
+"NSCameraUsageDescription" = "TIDAL vam preko kamere omogoča dodajanje profilne slike";
+"add_reaction" = "Dodaj odziv";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast uporablja bluetooth za povezovanje na zvočnike";
+"collapse_reactions" = "Strni odzive";
+"NSPhotoLibraryAddUsageDescription" = "TIDAL vam omogoča shranjevanje slik iz izvajalčevih objav na družbenih omrežjih";

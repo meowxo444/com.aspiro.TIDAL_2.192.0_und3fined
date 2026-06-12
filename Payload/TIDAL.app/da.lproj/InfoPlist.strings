@@ -1,0 +1,12 @@
+"reaction_fire" = "Ild-emoji";
+"NSBluetoothPeripheralUsageDescription" = "Google Cast bruger Bluetooth til at oprette forbindelse til højttalere";
+"NSMicrophoneUsageDescription" = "Reklamer kan benytte sig af mikrofonen";
+"reaction_love_eyes" = "Kærlighedsøjne-emoji";
+"NSLocalNetworkUsageDescription" = "Dette giver TIDAL mulighed for at oprette forbindelse og streame til enheder og højttalere som f.eks. Chromecast på dit lokale netværk";
+"NSPhotoLibraryUsageDescription" = "TIDAL bruger Fotos til at lade dig tilføje et profilbillede";
+"NSFaceIDUsageDescription" = "Godkend for at tillade eksplicit indhold";
+"NSCameraUsageDescription" = "TIDAL bruger kameraet til at lade dig tilføje et profilbillede";
+"add_reaction" = "Tilføj reaktion";
+"NSBluetoothAlwaysUsageDescription" = "Google Cast bruger Bluetooth til at oprette forbindelse til højttalere";
+"collapse_reactions" = "Skjul reaktioner";
+"NSPhotoLibraryAddUsageDescription" = "Med TIDAL kan du gemme billeder fra en kunstners feed";

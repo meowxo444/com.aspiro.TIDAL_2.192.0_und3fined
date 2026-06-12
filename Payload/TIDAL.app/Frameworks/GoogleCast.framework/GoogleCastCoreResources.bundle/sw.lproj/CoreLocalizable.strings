@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Mipangilio > Google > Vifaa na Kushiriki > Tuma kwenye kifaa hiki";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Hakikisha unakubali ombi la kutuma maudhui kwenye %@ yako";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Hakikisha unateua chaguo la 'Ruhusu Kutuma Maudhui kwenye wasifu wako' katika mipangilio ya kompyuta kibao yako.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Kwenye kompyuta kibao yako, nenda kwenye %@ kisha uchague 'Ruhusu Utumaji' katika wasifu wako.";
+"CAST_CONNECTION_FAILED_TITLE" = "Imeshindwa Kutuma kwenye %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Inatuma";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Hakikisha umewasha arifa kwenye %@ yako";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Funga";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Jaribu Tena";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Kubali ombi la kutuma maudhui kwenye %@ yako";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Ghairi";

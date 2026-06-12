@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Inställningar > Google > Enheter och delning > Casta till den här enheten";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Godkänn begäran om att casta på din %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Se till att du har valt Tillåt casting i din profil i surfplattans inställningar.";
+"GROUP_NAME" = "%1$@+%2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "På surfplattan går du till %@ och tillåter casting i din profil.";
+"CAST_CONNECTION_FAILED_TITLE" = "Det gick inte att casta till %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Castar";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Se till att aviseringar är aktiverade på din %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Stäng";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Försök igen";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Godkänn begäran om att casta på din %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Avbryt";

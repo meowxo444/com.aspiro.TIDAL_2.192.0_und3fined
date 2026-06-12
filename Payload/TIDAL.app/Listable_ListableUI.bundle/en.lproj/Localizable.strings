@@ -1,0 +1,4 @@
+"reorder.AccessibilityAction.MoveDown" = "Move down";
+"reorder.AccessibilityHint" = "Double tap and hold, wait for the sound, then drag to rearrange.";
+"reorder.AccessibilityAction.MoveUp" = "Move up";
+"reorder.AccessibilityLabel" = "Reorder";

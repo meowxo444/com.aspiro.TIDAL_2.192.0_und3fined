@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Configuració > Google > Dispositius i compartició > Emet a aquest dispositiu";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Assegura't d'acceptar la sol·licitud d'emissió al dispositiu %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Assegura't que hagis seleccionat Permet emetre contingut al teu perfil a la configuració de la tauleta.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "A la tauleta, ves a %@ i Permet emetre contingut al teu perfil.";
+"CAST_CONNECTION_FAILED_TITLE" = "No s'ha pogut emetre a %@";
+"CAST_CONNECTION_WAIT_TITLE" = "S'està emetent";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Assegura't que les notificacions estiguin activades al dispositiu %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Tanca";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Torna-ho a provar";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Accepta la sol·licitud d'emissió al dispositiu %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Cancel·la";

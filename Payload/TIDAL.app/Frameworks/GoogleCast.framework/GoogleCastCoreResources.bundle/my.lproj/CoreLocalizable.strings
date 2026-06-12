@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "ဆက်တင်များ > Google > စက်ပစ္စည်းများနှင့် မျှဝေခြင်း > ဤစက်သို့ ကာစ်လုပ်ရန်";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "သင့် %@ တွင် ကာစ်လုပ်ရန် တောင်းဆိုချက်ကို လက်ခံကြောင်း သေချာပါစေ";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "သင့်တက်ဘလက်၏ ဆက်တင်များရှိ သင့်ပရိုဖိုင်တွင် ‘ကာစ်လုပ်ခွင့်ပြုရန်’ ကို ရွေးချယ်ထားကြောင်း သေချာပါစေ။";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "သင့်တက်ဘလက်ရှိ ပရိုဖိုင်တွင် %@ မှတစ်ဆင့် ‘ကာစ်လုပ်ခွင့်ပြုရန်’ သို့သွားပါ။";
+"CAST_CONNECTION_FAILED_TITLE" = "%@ သို့ ကာစ်မလုပ်နိုင်ပါ";
+"CAST_CONNECTION_WAIT_TITLE" = "ကာစ်လုပ်နေသည်";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "သင့် %@ တွင် အကြောင်းကြားချက်များ ဖွင့်ထားကြောင်း သေချာပါစေ";
+"CAST_CONNECTION_CLOSE_BUTTON" = "ပိတ်ရန်";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "ထပ်စမ်းကြည့်ရန်";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "သင့် %@ တွင် ကာစ်လုပ်ရန် တောင်းဆိုချက်ကို လက်ခံပါ";
+"CAST_CONNECTION_CANCEL_BUTTON" = "မလုပ်တော့";

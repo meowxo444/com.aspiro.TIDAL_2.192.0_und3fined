@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Cài đặt > Google > Thiết bị và chia sẻ > Truyền tới thiết bị này";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Đảm bảo bạn chấp nhận yêu cầu truyền trên %@ của mình";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Hãy nhớ chọn \"Cho phép truyền khi đăng nhập vào hồ sơ\" trong phần cài đặt của máy tính bảng.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Trên máy tính bảng, hãy chuyển đến %@ rồi chọn \"Cho phép truyền khi đăng nhập vào hồ sơ\".";
+"CAST_CONNECTION_FAILED_TITLE" = "Không truyền được tới %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Đang truyền";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Đảm bảo bạn bật tính năng thông báo trên %@ của mình";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Đóng";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Thử lại";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Chấp nhận yêu cầu truyền trên %@ của bạn";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Huỷ";

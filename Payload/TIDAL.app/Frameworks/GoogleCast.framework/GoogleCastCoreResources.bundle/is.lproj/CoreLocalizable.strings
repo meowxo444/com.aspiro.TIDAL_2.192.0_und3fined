@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Stillingar > Google > Tæki og deiling > Senda út í þetta tæki";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Gættu þess að samþykkja útsendingarbeiðnina í %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Gættu þess að velja „Leyfa útsendingu“ á prófílnum þínum í stillingum spjaldtölvunnar.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "Farðu í %@ í spjaldtölvunni og leyfðu útsendingu á prófílnum.";
+"CAST_CONNECTION_FAILED_TITLE" = "Ekki tókst að senda út í %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Sendir út";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Gakktu úr skugga um að kveikt sé á tilkynningum fyrir %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Loka";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Reyna aftur";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Samþykkja beiðni um útsendingu í %@.";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Hætta við";

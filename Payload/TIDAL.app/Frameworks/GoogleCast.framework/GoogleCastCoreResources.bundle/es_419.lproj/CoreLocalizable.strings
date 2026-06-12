@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Configuración > Google > Dispositivos y uso compartido > Transmitir a este dispositivo";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Asegúrate de aceptar la solicitud de transmisión en tu %@";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "En la configuración de la tablet, asegúrate de seleccionar la opción Permitir transmisión en tu perfil.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "En la tablet, ve a %@ y permite la transmisión en tu perfil.";
+"CAST_CONNECTION_FAILED_TITLE" = "No se pudo transmitir a %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Transmisión de contenido";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Asegúrate de que las notificaciones estén habilitadas en tu %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Cerrar";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Reintentar";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Acepta la solicitud de transmisión en tu %@";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Cancelar";

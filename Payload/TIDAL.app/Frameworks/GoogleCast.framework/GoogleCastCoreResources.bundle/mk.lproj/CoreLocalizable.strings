@@ -1,0 +1,12 @@
+"CAST_CONNECTION_RECEIVER_SETTINGS_PATH" = "Поставки > Google > Уреди и споделување > Емитувај на уредов";
+"CAST_CONNECTION_USER_CANCELLED_DESCRIPTION" = "Погрижете се да го прифатете барањето за емитување на %@.";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_1_DESCRIPTION" = "Погрижете се да изберете „Дозволи емитување“ на вашиот профил во поставките на вашиот таблет.";
+"GROUP_NAME" = "%1$@ + %2$ld";
+"CAST_CONNECTION_PROFILE_DISABLED_PART_2_DESCRIPTION" = "На таблетот, одете во %@ и изберете „Дозволи емитување“ на вашиот профил.";
+"CAST_CONNECTION_FAILED_TITLE" = "Не можеше да се емитува на %@";
+"CAST_CONNECTION_WAIT_TITLE" = "Се емитува";
+"CAST_CONNECTION_NOTIFICATION_DISABLED_DESCRIPTION" = "Погрижете се да бидат вклучени известувањата на %@";
+"CAST_CONNECTION_CLOSE_BUTTON" = "Затвори";
+"CAST_CONNECTION_TRY_AGAIN_BUTTON" = "Обиди се пак";
+"CAST_CONNECTION_WAIT_DESCRIPTION" = "Прифатете барање за емитување на %@.";
+"CAST_CONNECTION_CANCEL_BUTTON" = "Откажи";
